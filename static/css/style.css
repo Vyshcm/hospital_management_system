@@ -1,0 +1,135 @@
+li:hover{
+    background-color: rgb(175, 158, 193);
+    border-radius: 10%;
+    border: 2px solid black;
+}
+.department-box {
+    width: 50%;
+    margin: 20px auto 20px auto;            /* centers the div */
+    background-color: #198754;   /* Bootstrap success green */
+    color: white;
+    text-align: center;
+    padding: 1rem;               /* similar to p-3 */
+    border-radius: 6px;  
+    border: 1px solid yellowgreen;        /* optional, looks nicer */
+}
+
+.main-content{
+  padding-bottom: 50px; /* must be >= footer height */
+}
+
+/* GRID CONTAINER → MAKES HORIZONTAL LAYOUT */
+.doctors-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    background-color: #f5f5f5; /* optional */
+}
+
+/* DOCTOR CARD */
+.doctor-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* DOCTOR IMAGE */
+.doctor-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+.doctor-info h3 {
+    margin-bottom: 6px;
+}
+
+.doctor-info p {
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.doctor-info h5 {
+    color: #198754;
+    font-weight: bold;
+}
+
+
+
+
+
+/* ===============================
+   BOOKING PAGE STYLES
+   =============================== */
+.booking-page{
+  min-height: calc(100vh - 120px);
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  padding:45px 15px;
+  background: linear-gradient(135deg,#e6f0ff,#f8fbff);
+}
+
+.booking-card{
+  width:100%;
+  max-width:780px;
+  background:#fff;
+  padding:28px 30px 32px;
+  border-radius:14px;
+  box-shadow:0 12px 30px rgba(0,0,0,0.12);
+  border:1px solid rgba(13,110,253,0.15);
+}
+
+.booking-title{
+  text-align:center;
+  margin:0 0 10px;
+  font-weight:800;
+  color:#0f172a;
+}
+
+.booking-line{
+  display: none;
+}
+
+.booking-form-horizontal .form-group{
+  margin-bottom:16px;
+}
+
+.booking-form-horizontal label{
+  font-weight:700;
+  color:#1f2937;
+  margin-bottom:6px;
+}
+
+.booking-form-horizontal .form-control,
+.booking-form-horizontal select{
+  background:#f9fbff;
+  border-radius:10px;
+  border:1px solid #cfd8e3;
+  padding:10px 12px;
+}
+
+.booking-btn{
+  display:block;
+  width:220px;
+  margin:22px auto 0;
+  padding:10px 20px;
+  background:#0d6efd;
+  border:none;
+  color:#fff;
+  font-weight:700;
+  border-radius:10px;
+  cursor:pointer;
+}
+.booking-btn:hover{ background:#0b5ed7; }
+
+@media (max-width:600px){
+  .booking-card{ padding:22px 18px 24px; }
+  .booking-btn{ width:100%; }
+}
